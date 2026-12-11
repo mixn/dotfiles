@@ -73,6 +73,12 @@
         "repo": "mvanhorn/last30days-skill"
       }
     },
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
+    },
     "ui-ux-pro-max-skill": {
       "source": {
         "source": "github",
