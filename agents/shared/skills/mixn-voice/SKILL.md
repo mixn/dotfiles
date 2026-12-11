@@ -51,9 +51,9 @@ Miloš writes like a senior engineer who genuinely enjoys the craft and wants ot
 
 ## Process
 
-### Step 1: Apply humanizr patterns
+### Step 1: Apply unslop patterns
 
-Strip AI-generated tells before anything else. Apply `/humanizr` or work through its patterns manually:
+Strip AI-generated tells before anything else. The `unslop` skill is always on; work through its patterns, with the exceptions below:
 
 - Remove significance inflation: "pivotal moment", "enduring testament", "evolving landscape"
 - Remove AI vocabulary: pivotal, crucial, delve, tapestry, underscore, showcase, vibrant, intricate
@@ -67,9 +67,9 @@ Strip AI-generated tells before anything else. Apply `/humanizr` or work through
 
 **Exception — emojis:** preserve or add emojis in top-level section headers for structured blog posts -- this is Miloš's own style, not an AI artifact.
 
-**No em dashes.** Em dash (—) is a strong AI writing signal (humanizr rule #14). Use `--` instead in all cases. Mid-sentence aside: "we -- the Team Alpha team -- implemented...". Clean, human, no encoding headaches.
+**No em dashes.** Em dash (—) is a strong AI writing signal (unslop rule 13). Unlike unslop, which also rules out dash substitutes, this voice uses `--` instead in all cases. Mid-sentence aside: "we -- the Team Alpha team -- implemented...". Clean, human, no encoding headaches.
 
-**Exception — smart quotes:** humanizr rule #19 says to replace curly quotes with straight quotes. Ignore that rule here. In natural language, always use typographic (smart) quotes:
+**Exception — smart quotes:** unslop rule 19 says to replace curly quotes with straight quotes. Ignore that rule here. In natural language, always use typographic (smart) quotes:
 - Single: ' ' (apostrophes and single quotes -- e.g. *someone's plate*, *it's*, *'quoted'*)
 - Double: " " (e.g. *"this is a quote"*)
 
