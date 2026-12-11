@@ -49,14 +49,6 @@
   ],
   "skills": [
     {
-      "name": "find-skills",
-      "path": "shared/skills/find-skills",
-      "tools": [
-        "claude",
-        "codex"
-      ]
-    },
-    {
       "name": "mixn-voice",
       "path": "shared/skills/mixn-voice",
       "tools": [
