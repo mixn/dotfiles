@@ -1,0 +1,3209 @@
+{
+ "version": 1,
+ "source": [
+  "wikidata",
+  "mledoze/countries"
+ ],
+ "countries": [
+  {
+   "iso": "AD",
+   "name": "Andorra",
+   "name_aliases": [],
+   "capitals": [
+    "Andorra la Vella"
+   ],
+   "capital_aliases": [],
+   "flag": "🇦🇩",
+   "region": "Europa",
+   "subregion": "Südeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AE",
+   "name": "Vereinigte Arabische Emirate",
+   "name_aliases": [
+    "United Arab Emirates"
+   ],
+   "capitals": [
+    "Abu Dhabi"
+   ],
+   "capital_aliases": [],
+   "flag": "🇦🇪",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AF",
+   "name": "Afghanistan",
+   "name_aliases": [],
+   "capitals": [
+    "Kabul"
+   ],
+   "capital_aliases": [],
+   "flag": "🇦🇫",
+   "region": "Asien",
+   "subregion": "Südasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AG",
+   "name": "Antigua und Barbuda",
+   "name_aliases": [
+    "Antigua and Barbuda"
+   ],
+   "capitals": [
+    "St. John's"
+   ],
+   "capital_aliases": [
+    "Saint John's"
+   ],
+   "flag": "🇦🇬",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AL",
+   "name": "Albanien",
+   "name_aliases": [
+    "Albania"
+   ],
+   "capitals": [
+    "Tirana"
+   ],
+   "capital_aliases": [],
+   "flag": "🇦🇱",
+   "region": "Europa",
+   "subregion": "Südosteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AM",
+   "name": "Armenien",
+   "name_aliases": [
+    "Armenia"
+   ],
+   "capitals": [
+    "Jerewan"
+   ],
+   "capital_aliases": [
+    "Yerevan"
+   ],
+   "flag": "🇦🇲",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AO",
+   "name": "Angola",
+   "name_aliases": [],
+   "capitals": [
+    "Luanda"
+   ],
+   "capital_aliases": [],
+   "flag": "🇦🇴",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AR",
+   "name": "Argentinien",
+   "name_aliases": [
+    "Argentina"
+   ],
+   "capitals": [
+    "Buenos Aires"
+   ],
+   "capital_aliases": [],
+   "flag": "🇦🇷",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AT",
+   "name": "Österreich",
+   "name_aliases": [
+    "Austria"
+   ],
+   "capitals": [
+    "Wien"
+   ],
+   "capital_aliases": [
+    "Vienna"
+   ],
+   "flag": "🇦🇹",
+   "region": "Europa",
+   "subregion": "Mitteleuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AU",
+   "name": "Australien",
+   "name_aliases": [
+    "Australia"
+   ],
+   "capitals": [
+    "Canberra"
+   ],
+   "capital_aliases": [],
+   "flag": "🇦🇺",
+   "region": "Ozeanien",
+   "subregion": "Australien und Neuseeland",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "AZ",
+   "name": "Aserbaidschan",
+   "name_aliases": [
+    "Azerbaijan"
+   ],
+   "capitals": [
+    "Baku"
+   ],
+   "capital_aliases": [],
+   "flag": "🇦🇿",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BA",
+   "name": "Bosnien und Herzegowina",
+   "name_aliases": [
+    "Bosnia and Herzegovina",
+    "Bosnien",
+    "Bosnien-Herzegowina",
+    "BiH"
+   ],
+   "capitals": [
+    "Sarajevo"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇦",
+   "region": "Europa",
+   "subregion": "Südosteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BB",
+   "name": "Barbados",
+   "name_aliases": [],
+   "capitals": [
+    "Bridgetown"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇧",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BD",
+   "name": "Bangladesch",
+   "name_aliases": [
+    "Bangladesh"
+   ],
+   "capitals": [
+    "Dhaka"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇩",
+   "region": "Asien",
+   "subregion": "Südasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BE",
+   "name": "Belgien",
+   "name_aliases": [
+    "Belgium"
+   ],
+   "capitals": [
+    "Brüssel"
+   ],
+   "capital_aliases": [
+    "Brussels"
+   ],
+   "flag": "🇧🇪",
+   "region": "Europa",
+   "subregion": "Westeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BF",
+   "name": "Burkina Faso",
+   "name_aliases": [],
+   "capitals": [
+    "Ouagadougou"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇫",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BG",
+   "name": "Bulgarien",
+   "name_aliases": [
+    "Bulgaria"
+   ],
+   "capitals": [
+    "Sofia"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇬",
+   "region": "Europa",
+   "subregion": "Südosteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BH",
+   "name": "Bahrain",
+   "name_aliases": [],
+   "capitals": [
+    "Manama"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇭",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BI",
+   "name": "Burundi",
+   "name_aliases": [],
+   "capitals": [
+    "Gitega"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇮",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BJ",
+   "name": "Benin",
+   "name_aliases": [],
+   "capitals": [
+    "Porto-Novo",
+    "Cotonou"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇯",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": "Porto-Novo ist offiziell, Cotonou Regierungssitz."
+  },
+  {
+   "iso": "BN",
+   "name": "Brunei",
+   "name_aliases": [],
+   "capitals": [
+    "Bandar Seri Begawan"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇳",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BO",
+   "name": "Bolivien",
+   "name_aliases": [
+    "Bolivia"
+   ],
+   "capitals": [
+    "Sucre",
+    "La Paz"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇴",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": "Sucre ist Verfassungshauptstadt, La Paz Regierungssitz. Beides gilt."
+  },
+  {
+   "iso": "BR",
+   "name": "Brasilien",
+   "name_aliases": [
+    "Brazil"
+   ],
+   "capitals": [
+    "Brasília"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇷",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BS",
+   "name": "Bahamas",
+   "name_aliases": [
+    "The Bahamas"
+   ],
+   "capitals": [
+    "Nassau"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇸",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BT",
+   "name": "Bhutan",
+   "name_aliases": [],
+   "capitals": [
+    "Thimphu"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇹",
+   "region": "Asien",
+   "subregion": "Südasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BW",
+   "name": "Botswana",
+   "name_aliases": [],
+   "capitals": [
+    "Gaborone"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇼",
+   "region": "Afrika",
+   "subregion": "Südliches Afrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BY",
+   "name": "Belarus",
+   "name_aliases": [
+    "Weissrussland",
+    "Weißrussland"
+   ],
+   "capitals": [
+    "Minsk"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇾",
+   "region": "Europa",
+   "subregion": "Osteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "BZ",
+   "name": "Belize",
+   "name_aliases": [],
+   "capitals": [
+    "Belmopan"
+   ],
+   "capital_aliases": [],
+   "flag": "🇧🇿",
+   "region": "Amerika",
+   "subregion": "Mittelamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CA",
+   "name": "Kanada",
+   "name_aliases": [
+    "Canada"
+   ],
+   "capitals": [
+    "Ottawa"
+   ],
+   "capital_aliases": [],
+   "flag": "🇨🇦",
+   "region": "Amerika",
+   "subregion": "Nordamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CD",
+   "name": "Demokratische Republik Kongo",
+   "name_aliases": [
+    "Democratic Republic of the Congo",
+    "DR Kongo",
+    "Kongo-Kinshasa"
+   ],
+   "capitals": [
+    "Kinshasa"
+   ],
+   "capital_aliases": [],
+   "flag": "🇨🇩",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CF",
+   "name": "Zentralafrikanische Republik",
+   "name_aliases": [
+    "Central African Republic"
+   ],
+   "capitals": [
+    "Bangui"
+   ],
+   "capital_aliases": [],
+   "flag": "🇨🇫",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CG",
+   "name": "Republik Kongo",
+   "name_aliases": [
+    "Republic of the Congo",
+    "Kongo-Brazzaville"
+   ],
+   "capitals": [
+    "Brazzaville"
+   ],
+   "capital_aliases": [],
+   "flag": "🇨🇬",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CH",
+   "name": "Schweiz",
+   "name_aliases": [
+    "Switzerland"
+   ],
+   "capitals": [
+    "Bern"
+   ],
+   "capital_aliases": [],
+   "flag": "🇨🇭",
+   "region": "Europa",
+   "subregion": "Westeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CI",
+   "name": "Elfenbeinküste",
+   "name_aliases": [
+    "Ivory Coast",
+    "Cote d'Ivoire",
+    "Côte d'Ivoire"
+   ],
+   "capitals": [
+    "Yamoussoukro"
+   ],
+   "capital_aliases": [
+    "Abidjan"
+   ],
+   "flag": "🇨🇮",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": "Yamoussoukro ist seit 1983 offiziell, Abidjan blieb Regierungssitz."
+  },
+  {
+   "iso": "CL",
+   "name": "Chile",
+   "name_aliases": [],
+   "capitals": [
+    "Santiago de Chile"
+   ],
+   "capital_aliases": [
+    "Santiago"
+   ],
+   "flag": "🇨🇱",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CM",
+   "name": "Kamerun",
+   "name_aliases": [
+    "Cameroon"
+   ],
+   "capitals": [
+    "Yaoundé"
+   ],
+   "capital_aliases": [],
+   "flag": "🇨🇲",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CN",
+   "name": "China",
+   "name_aliases": [
+    "Volksrepublik China",
+    "People's Republic of China"
+   ],
+   "capitals": [
+    "Peking"
+   ],
+   "capital_aliases": [
+    "Beijing"
+   ],
+   "flag": "🇨🇳",
+   "region": "Asien",
+   "subregion": "Ostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CO",
+   "name": "Kolumbien",
+   "name_aliases": [
+    "Colombia"
+   ],
+   "capitals": [
+    "Bogotá"
+   ],
+   "capital_aliases": [],
+   "flag": "🇨🇴",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CR",
+   "name": "Costa Rica",
+   "name_aliases": [],
+   "capitals": [
+    "San José"
+   ],
+   "capital_aliases": [],
+   "flag": "🇨🇷",
+   "region": "Amerika",
+   "subregion": "Mittelamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CU",
+   "name": "Kuba",
+   "name_aliases": [
+    "Cuba"
+   ],
+   "capitals": [
+    "Havanna"
+   ],
+   "capital_aliases": [
+    "Havana"
+   ],
+   "flag": "🇨🇺",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CV",
+   "name": "Kap Verde",
+   "name_aliases": [
+    "Cape Verde",
+    "Cabo Verde"
+   ],
+   "capitals": [
+    "Praia"
+   ],
+   "capital_aliases": [],
+   "flag": "🇨🇻",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CY",
+   "name": "Zypern",
+   "name_aliases": [
+    "Cyprus"
+   ],
+   "capitals": [
+    "Nikosia"
+   ],
+   "capital_aliases": [
+    "Nicosia"
+   ],
+   "flag": "🇨🇾",
+   "region": "Europa",
+   "subregion": "Südeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "CZ",
+   "name": "Tschechien",
+   "name_aliases": [
+    "Czech Republic",
+    "Tschechische Republik"
+   ],
+   "capitals": [
+    "Prag"
+   ],
+   "capital_aliases": [
+    "Prague"
+   ],
+   "flag": "🇨🇿",
+   "region": "Europa",
+   "subregion": "Mitteleuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "DE",
+   "name": "Deutschland",
+   "name_aliases": [
+    "Germany"
+   ],
+   "capitals": [
+    "Berlin"
+   ],
+   "capital_aliases": [],
+   "flag": "🇩🇪",
+   "region": "Europa",
+   "subregion": "Westeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "DJ",
+   "name": "Dschibuti",
+   "name_aliases": [
+    "Djibouti"
+   ],
+   "capitals": [
+    "Dschibuti"
+   ],
+   "capital_aliases": [
+    "Djibouti"
+   ],
+   "flag": "🇩🇯",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "DK",
+   "name": "Dänemark",
+   "name_aliases": [
+    "Denmark"
+   ],
+   "capitals": [
+    "Kopenhagen"
+   ],
+   "capital_aliases": [
+    "Copenhagen"
+   ],
+   "flag": "🇩🇰",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "DM",
+   "name": "Dominica",
+   "name_aliases": [],
+   "capitals": [
+    "Roseau"
+   ],
+   "capital_aliases": [],
+   "flag": "🇩🇲",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "DO",
+   "name": "Dominikanische Republik",
+   "name_aliases": [
+    "Dominican Republic"
+   ],
+   "capitals": [
+    "Santo Domingo"
+   ],
+   "capital_aliases": [],
+   "flag": "🇩🇴",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "DZ",
+   "name": "Algerien",
+   "name_aliases": [
+    "Algeria"
+   ],
+   "capitals": [
+    "Algier"
+   ],
+   "capital_aliases": [
+    "Algiers"
+   ],
+   "flag": "🇩🇿",
+   "region": "Afrika",
+   "subregion": "Nordafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "EC",
+   "name": "Ecuador",
+   "name_aliases": [],
+   "capitals": [
+    "Quito"
+   ],
+   "capital_aliases": [],
+   "flag": "🇪🇨",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "EE",
+   "name": "Estland",
+   "name_aliases": [
+    "Estonia"
+   ],
+   "capitals": [
+    "Tallinn"
+   ],
+   "capital_aliases": [],
+   "flag": "🇪🇪",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "EG",
+   "name": "Ägypten",
+   "name_aliases": [
+    "Egypt"
+   ],
+   "capitals": [
+    "Kairo"
+   ],
+   "capital_aliases": [
+    "Cairo"
+   ],
+   "flag": "🇪🇬",
+   "region": "Afrika",
+   "subregion": "Nordafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "ER",
+   "name": "Eritrea",
+   "name_aliases": [],
+   "capitals": [
+    "Asmara"
+   ],
+   "capital_aliases": [],
+   "flag": "🇪🇷",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "ES",
+   "name": "Spanien",
+   "name_aliases": [
+    "Spain"
+   ],
+   "capitals": [
+    "Madrid"
+   ],
+   "capital_aliases": [],
+   "flag": "🇪🇸",
+   "region": "Europa",
+   "subregion": "Südeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "ET",
+   "name": "Äthiopien",
+   "name_aliases": [
+    "Ethiopia"
+   ],
+   "capitals": [
+    "Addis Abeba"
+   ],
+   "capital_aliases": [
+    "Addis Ababa"
+   ],
+   "flag": "🇪🇹",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "FI",
+   "name": "Finnland",
+   "name_aliases": [
+    "Finland"
+   ],
+   "capitals": [
+    "Helsinki"
+   ],
+   "capital_aliases": [],
+   "flag": "🇫🇮",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "FJ",
+   "name": "Fidschi",
+   "name_aliases": [
+    "Fiji"
+   ],
+   "capitals": [
+    "Suva"
+   ],
+   "capital_aliases": [],
+   "flag": "🇫🇯",
+   "region": "Ozeanien",
+   "subregion": "Melanesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "FM",
+   "name": "Föderierte Staaten von Mikronesien",
+   "name_aliases": [
+    "Federated States of Micronesia"
+   ],
+   "capitals": [
+    "Palikir"
+   ],
+   "capital_aliases": [],
+   "flag": "🇫🇲",
+   "region": "Ozeanien",
+   "subregion": "Mikronesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "FR",
+   "name": "Frankreich",
+   "name_aliases": [
+    "France"
+   ],
+   "capitals": [
+    "Paris"
+   ],
+   "capital_aliases": [],
+   "flag": "🇫🇷",
+   "region": "Europa",
+   "subregion": "Westeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GA",
+   "name": "Gabun",
+   "name_aliases": [
+    "Gabon"
+   ],
+   "capitals": [
+    "Libreville"
+   ],
+   "capital_aliases": [],
+   "flag": "🇬🇦",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GB",
+   "name": "Vereinigtes Königreich",
+   "name_aliases": [
+    "United Kingdom",
+    "Grossbritannien",
+    "Großbritannien",
+    "UK"
+   ],
+   "capitals": [
+    "London"
+   ],
+   "capital_aliases": [],
+   "flag": "🇬🇧",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GB-ENG",
+   "name": "England",
+   "name_aliases": [],
+   "capitals": [
+    "London"
+   ],
+   "capital_aliases": [],
+   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "constituent",
+   "note": "Landesteil des Vereinigten Königreichs, kein souveräner Staat. Eigener Fußballverband seit 1863."
+  },
+  {
+   "iso": "GB-NIR",
+   "name": "Nordirland",
+   "name_aliases": [
+    "Northern Ireland"
+   ],
+   "capitals": [
+    "Belfast"
+   ],
+   "capital_aliases": [],
+   "flag": "",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "constituent",
+   "note": "Landesteil des Vereinigten Königreichs. Hat seit 1973 keine offizielle eigene Flagge — deshalb keine Flaggenkarten."
+  },
+  {
+   "iso": "GB-SCT",
+   "name": "Schottland",
+   "name_aliases": [
+    "Scotland"
+   ],
+   "capitals": [
+    "Edinburgh"
+   ],
+   "capital_aliases": [
+    "Edinburg"
+   ],
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "constituent",
+   "note": "Landesteil des Vereinigten Königreichs mit eigenem Parlament und Rechtssystem."
+  },
+  {
+   "iso": "GB-WLS",
+   "name": "Wales",
+   "name_aliases": [
+    "Cymru"
+   ],
+   "capitals": [
+    "Cardiff"
+   ],
+   "capital_aliases": [
+    "Caerdydd"
+   ],
+   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "constituent",
+   "note": "Landesteil des Vereinigten Königreichs. Cardiff ist erst seit 1955 offiziell Hauptstadt."
+  },
+  {
+   "iso": "GD",
+   "name": "Grenada",
+   "name_aliases": [],
+   "capitals": [
+    "St. George’s"
+   ],
+   "capital_aliases": [
+    "St. George's"
+   ],
+   "flag": "🇬🇩",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GE",
+   "name": "Georgien",
+   "name_aliases": [
+    "Georgia"
+   ],
+   "capitals": [
+    "Tiflis"
+   ],
+   "capital_aliases": [
+    "Tbilisi"
+   ],
+   "flag": "🇬🇪",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GH",
+   "name": "Ghana",
+   "name_aliases": [],
+   "capitals": [
+    "Accra"
+   ],
+   "capital_aliases": [],
+   "flag": "🇬🇭",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GM",
+   "name": "Gambia",
+   "name_aliases": [
+    "The Gambia"
+   ],
+   "capitals": [
+    "Banjul"
+   ],
+   "capital_aliases": [],
+   "flag": "🇬🇲",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GN",
+   "name": "Guinea",
+   "name_aliases": [],
+   "capitals": [
+    "Conakry"
+   ],
+   "capital_aliases": [],
+   "flag": "🇬🇳",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GQ",
+   "name": "Äquatorialguinea",
+   "name_aliases": [
+    "Equatorial Guinea"
+   ],
+   "capitals": [
+    "Ciudad de la Paz"
+   ],
+   "capital_aliases": [],
+   "flag": "🇬🇶",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GR",
+   "name": "Griechenland",
+   "name_aliases": [
+    "Greece"
+   ],
+   "capitals": [
+    "Athen"
+   ],
+   "capital_aliases": [
+    "Athens"
+   ],
+   "flag": "🇬🇷",
+   "region": "Europa",
+   "subregion": "Südeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GT",
+   "name": "Guatemala",
+   "name_aliases": [],
+   "capitals": [
+    "Guatemala-Stadt"
+   ],
+   "capital_aliases": [
+    "Guatemala City"
+   ],
+   "flag": "🇬🇹",
+   "region": "Amerika",
+   "subregion": "Mittelamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GW",
+   "name": "Guinea-Bissau",
+   "name_aliases": [],
+   "capitals": [
+    "Bissau"
+   ],
+   "capital_aliases": [],
+   "flag": "🇬🇼",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "GY",
+   "name": "Guyana",
+   "name_aliases": [],
+   "capitals": [
+    "Georgetown"
+   ],
+   "capital_aliases": [],
+   "flag": "🇬🇾",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "HN",
+   "name": "Honduras",
+   "name_aliases": [],
+   "capitals": [
+    "Tegucigalpa"
+   ],
+   "capital_aliases": [],
+   "flag": "🇭🇳",
+   "region": "Amerika",
+   "subregion": "Mittelamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "HR",
+   "name": "Kroatien",
+   "name_aliases": [
+    "Croatia"
+   ],
+   "capitals": [
+    "Zagreb"
+   ],
+   "capital_aliases": [],
+   "flag": "🇭🇷",
+   "region": "Europa",
+   "subregion": "Südosteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "HT",
+   "name": "Haiti",
+   "name_aliases": [],
+   "capitals": [
+    "Port-au-Prince"
+   ],
+   "capital_aliases": [],
+   "flag": "🇭🇹",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "HU",
+   "name": "Ungarn",
+   "name_aliases": [
+    "Hungary"
+   ],
+   "capitals": [
+    "Budapest"
+   ],
+   "capital_aliases": [],
+   "flag": "🇭🇺",
+   "region": "Europa",
+   "subregion": "Mitteleuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "ID",
+   "name": "Indonesien",
+   "name_aliases": [
+    "Indonesia"
+   ],
+   "capitals": [
+    "Jakarta",
+    "Nusantara"
+   ],
+   "capital_aliases": [],
+   "flag": "🇮🇩",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": "Verlegung nach Nusantara laeuft; Jakarta gilt weiterhin."
+  },
+  {
+   "iso": "IE",
+   "name": "Irland",
+   "name_aliases": [
+    "Ireland"
+   ],
+   "capitals": [
+    "Dublin"
+   ],
+   "capital_aliases": [],
+   "flag": "🇮🇪",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "IL",
+   "name": "Israel",
+   "name_aliases": [],
+   "capitals": [
+    "Jerusalem",
+    "Tel Aviv-Jaffa"
+   ],
+   "capital_aliases": [
+    "Tel Aviv"
+   ],
+   "flag": "🇮🇱",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": "Jerusalem ist voelkerrechtlich umstritten; viele Botschaften sitzen in Tel Aviv."
+  },
+  {
+   "iso": "IN",
+   "name": "Indien",
+   "name_aliases": [
+    "India"
+   ],
+   "capitals": [
+    "Neu-Delhi"
+   ],
+   "capital_aliases": [
+    "New Delhi"
+   ],
+   "flag": "🇮🇳",
+   "region": "Asien",
+   "subregion": "Südasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "IQ",
+   "name": "Irak",
+   "name_aliases": [
+    "Iraq"
+   ],
+   "capitals": [
+    "Bagdad"
+   ],
+   "capital_aliases": [
+    "Baghdad"
+   ],
+   "flag": "🇮🇶",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "IR",
+   "name": "Iran",
+   "name_aliases": [],
+   "capitals": [
+    "Teheran"
+   ],
+   "capital_aliases": [
+    "Tehran"
+   ],
+   "flag": "🇮🇷",
+   "region": "Asien",
+   "subregion": "Südasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "IS",
+   "name": "Island",
+   "name_aliases": [
+    "Iceland"
+   ],
+   "capitals": [
+    "Reykjavík"
+   ],
+   "capital_aliases": [],
+   "flag": "🇮🇸",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "IT",
+   "name": "Italien",
+   "name_aliases": [
+    "Italy"
+   ],
+   "capitals": [
+    "Rom"
+   ],
+   "capital_aliases": [
+    "Rome"
+   ],
+   "flag": "🇮🇹",
+   "region": "Europa",
+   "subregion": "Südeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "JM",
+   "name": "Jamaika",
+   "name_aliases": [
+    "Jamaica"
+   ],
+   "capitals": [
+    "Kingston"
+   ],
+   "capital_aliases": [],
+   "flag": "🇯🇲",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "JO",
+   "name": "Jordanien",
+   "name_aliases": [
+    "Jordan"
+   ],
+   "capitals": [
+    "Amman"
+   ],
+   "capital_aliases": [],
+   "flag": "🇯🇴",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "JP",
+   "name": "Japan",
+   "name_aliases": [],
+   "capitals": [
+    "Tokio"
+   ],
+   "capital_aliases": [
+    "Tokyo"
+   ],
+   "flag": "🇯🇵",
+   "region": "Asien",
+   "subregion": "Ostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KE",
+   "name": "Kenia",
+   "name_aliases": [
+    "Kenya"
+   ],
+   "capitals": [
+    "Nairobi"
+   ],
+   "capital_aliases": [],
+   "flag": "🇰🇪",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KG",
+   "name": "Kirgisistan",
+   "name_aliases": [
+    "Kyrgyzstan"
+   ],
+   "capitals": [
+    "Bischkek"
+   ],
+   "capital_aliases": [
+    "Bishkek"
+   ],
+   "flag": "🇰🇬",
+   "region": "Asien",
+   "subregion": "Zentralasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KH",
+   "name": "Kambodscha",
+   "name_aliases": [
+    "Cambodia"
+   ],
+   "capitals": [
+    "Phnom Penh"
+   ],
+   "capital_aliases": [],
+   "flag": "🇰🇭",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KI",
+   "name": "Kiribati",
+   "name_aliases": [],
+   "capitals": [
+    "South Tarawa"
+   ],
+   "capital_aliases": [],
+   "flag": "🇰🇮",
+   "region": "Ozeanien",
+   "subregion": "Mikronesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KM",
+   "name": "Komoren",
+   "name_aliases": [
+    "Comoros"
+   ],
+   "capitals": [
+    "Moroni"
+   ],
+   "capital_aliases": [],
+   "flag": "🇰🇲",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KN",
+   "name": "St. Kitts und Nevis",
+   "name_aliases": [
+    "Saint Kitts and Nevis"
+   ],
+   "capitals": [
+    "Basseterre"
+   ],
+   "capital_aliases": [],
+   "flag": "🇰🇳",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KP",
+   "name": "Nordkorea",
+   "name_aliases": [
+    "North Korea"
+   ],
+   "capitals": [
+    "Pjöngjang"
+   ],
+   "capital_aliases": [
+    "Pyongyang"
+   ],
+   "flag": "🇰🇵",
+   "region": "Asien",
+   "subregion": "Ostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KR",
+   "name": "Südkorea",
+   "name_aliases": [
+    "South Korea"
+   ],
+   "capitals": [
+    "Seoul"
+   ],
+   "capital_aliases": [],
+   "flag": "🇰🇷",
+   "region": "Asien",
+   "subregion": "Ostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KW",
+   "name": "Kuwait",
+   "name_aliases": [],
+   "capitals": [
+    "Kuweit-Stadt"
+   ],
+   "capital_aliases": [
+    "Kuwait City"
+   ],
+   "flag": "🇰🇼",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "KZ",
+   "name": "Kasachstan",
+   "name_aliases": [
+    "Kazakhstan"
+   ],
+   "capitals": [
+    "Astana"
+   ],
+   "capital_aliases": [],
+   "flag": "🇰🇿",
+   "region": "Asien",
+   "subregion": "Zentralasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LA",
+   "name": "Laos",
+   "name_aliases": [],
+   "capitals": [
+    "Vientiane"
+   ],
+   "capital_aliases": [],
+   "flag": "🇱🇦",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LB",
+   "name": "Libanon",
+   "name_aliases": [
+    "Lebanon"
+   ],
+   "capitals": [
+    "Beirut"
+   ],
+   "capital_aliases": [],
+   "flag": "🇱🇧",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LC",
+   "name": "St. Lucia",
+   "name_aliases": [
+    "Saint Lucia"
+   ],
+   "capitals": [
+    "Castries"
+   ],
+   "capital_aliases": [],
+   "flag": "🇱🇨",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LI",
+   "name": "Liechtenstein",
+   "name_aliases": [],
+   "capitals": [
+    "Vaduz"
+   ],
+   "capital_aliases": [],
+   "flag": "🇱🇮",
+   "region": "Europa",
+   "subregion": "Westeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LK",
+   "name": "Sri Lanka",
+   "name_aliases": [],
+   "capitals": [
+    "Sri Jayewardenepura Kotte",
+    "Colombo"
+   ],
+   "capital_aliases": [
+    "Sri Jayawardenepura Kotte"
+   ],
+   "flag": "🇱🇰",
+   "region": "Asien",
+   "subregion": "Südasien",
+   "status": "un",
+   "note": "Kotte ist offizielle Hauptstadt, Colombo die grosse Hafen- und Wirtschaftsstadt. Beides gilt."
+  },
+  {
+   "iso": "LR",
+   "name": "Liberia",
+   "name_aliases": [],
+   "capitals": [
+    "Monrovia"
+   ],
+   "capital_aliases": [],
+   "flag": "🇱🇷",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LS",
+   "name": "Lesotho",
+   "name_aliases": [],
+   "capitals": [
+    "Maseru"
+   ],
+   "capital_aliases": [],
+   "flag": "🇱🇸",
+   "region": "Afrika",
+   "subregion": "Südliches Afrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LT",
+   "name": "Litauen",
+   "name_aliases": [
+    "Lithuania"
+   ],
+   "capitals": [
+    "Vilnius"
+   ],
+   "capital_aliases": [],
+   "flag": "🇱🇹",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LU",
+   "name": "Luxemburg",
+   "name_aliases": [
+    "Luxembourg"
+   ],
+   "capitals": [
+    "Luxemburg"
+   ],
+   "capital_aliases": [
+    "Luxembourg"
+   ],
+   "flag": "🇱🇺",
+   "region": "Europa",
+   "subregion": "Westeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LV",
+   "name": "Lettland",
+   "name_aliases": [
+    "Latvia"
+   ],
+   "capitals": [
+    "Riga"
+   ],
+   "capital_aliases": [],
+   "flag": "🇱🇻",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "LY",
+   "name": "Libyen",
+   "name_aliases": [
+    "Libya"
+   ],
+   "capitals": [
+    "Tripolis"
+   ],
+   "capital_aliases": [
+    "Tripoli"
+   ],
+   "flag": "🇱🇾",
+   "region": "Afrika",
+   "subregion": "Nordafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MA",
+   "name": "Marokko",
+   "name_aliases": [
+    "Morocco"
+   ],
+   "capitals": [
+    "Rabat"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇦",
+   "region": "Afrika",
+   "subregion": "Nordafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MC",
+   "name": "Monaco",
+   "name_aliases": [],
+   "capitals": [
+    "Monaco"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇨",
+   "region": "Europa",
+   "subregion": "Westeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MD",
+   "name": "Moldau",
+   "name_aliases": [
+    "Moldova",
+    "Moldawien"
+   ],
+   "capitals": [
+    "Kischinau"
+   ],
+   "capital_aliases": [
+    "Chișinău"
+   ],
+   "flag": "🇲🇩",
+   "region": "Europa",
+   "subregion": "Osteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "ME",
+   "name": "Montenegro",
+   "name_aliases": [],
+   "capitals": [
+    "Podgorica"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇪",
+   "region": "Europa",
+   "subregion": "Südosteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MG",
+   "name": "Madagaskar",
+   "name_aliases": [
+    "Madagascar"
+   ],
+   "capitals": [
+    "Antananarivo"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇬",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MH",
+   "name": "Marshallinseln",
+   "name_aliases": [
+    "Marshall Islands"
+   ],
+   "capitals": [
+    "Majuro"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇭",
+   "region": "Ozeanien",
+   "subregion": "Mikronesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MK",
+   "name": "Nordmazedonien",
+   "name_aliases": [
+    "North Macedonia",
+    "Mazedonien"
+   ],
+   "capitals": [
+    "Skopje"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇰",
+   "region": "Europa",
+   "subregion": "Südosteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "ML",
+   "name": "Mali",
+   "name_aliases": [],
+   "capitals": [
+    "Bamako"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇱",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MM",
+   "name": "Myanmar",
+   "name_aliases": [
+    "Birma",
+    "Burma"
+   ],
+   "capitals": [
+    "Naypyidaw"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇲",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MN",
+   "name": "Mongolei",
+   "name_aliases": [
+    "Mongolia"
+   ],
+   "capitals": [
+    "Ulaanbaatar"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇳",
+   "region": "Asien",
+   "subregion": "Ostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MR",
+   "name": "Mauretanien",
+   "name_aliases": [
+    "Mauritania"
+   ],
+   "capitals": [
+    "Nouakchott"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇷",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MT",
+   "name": "Malta",
+   "name_aliases": [],
+   "capitals": [
+    "Valletta"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇹",
+   "region": "Europa",
+   "subregion": "Südeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MU",
+   "name": "Mauritius",
+   "name_aliases": [],
+   "capitals": [
+    "Port Louis"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇺",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MV",
+   "name": "Malediven",
+   "name_aliases": [
+    "Maldives"
+   ],
+   "capitals": [
+    "Malé"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇻",
+   "region": "Asien",
+   "subregion": "Südasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MW",
+   "name": "Malawi",
+   "name_aliases": [],
+   "capitals": [
+    "Lilongwe"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇼",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MX",
+   "name": "Mexiko",
+   "name_aliases": [
+    "Mexico"
+   ],
+   "capitals": [
+    "Mexiko-Stadt"
+   ],
+   "capital_aliases": [
+    "Mexico City"
+   ],
+   "flag": "🇲🇽",
+   "region": "Amerika",
+   "subregion": "Nordamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "MY",
+   "name": "Malaysia",
+   "name_aliases": [],
+   "capitals": [
+    "Kuala Lumpur",
+    "Putrajaya"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇾",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": "Kuala Lumpur ist Hauptstadt, Putrajaya Regierungssitz."
+  },
+  {
+   "iso": "MZ",
+   "name": "Mosambik",
+   "name_aliases": [
+    "Mozambique"
+   ],
+   "capitals": [
+    "Maputo"
+   ],
+   "capital_aliases": [],
+   "flag": "🇲🇿",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "NA",
+   "name": "Namibia",
+   "name_aliases": [],
+   "capitals": [
+    "Windhoek"
+   ],
+   "capital_aliases": [],
+   "flag": "🇳🇦",
+   "region": "Afrika",
+   "subregion": "Südliches Afrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "NE",
+   "name": "Niger",
+   "name_aliases": [],
+   "capitals": [
+    "Niamey"
+   ],
+   "capital_aliases": [],
+   "flag": "🇳🇪",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "NG",
+   "name": "Nigeria",
+   "name_aliases": [],
+   "capitals": [
+    "Abuja"
+   ],
+   "capital_aliases": [
+    "Abudscha"
+   ],
+   "flag": "🇳🇬",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "NI",
+   "name": "Nicaragua",
+   "name_aliases": [],
+   "capitals": [
+    "Managua"
+   ],
+   "capital_aliases": [],
+   "flag": "🇳🇮",
+   "region": "Amerika",
+   "subregion": "Mittelamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "NL",
+   "name": "Niederlande",
+   "name_aliases": [
+    "Königreich der Niederlande",
+    "Kingdom of the Netherlands",
+    "Netherlands",
+    "Holland"
+   ],
+   "capitals": [
+    "Amsterdam",
+    "Den Haag"
+   ],
+   "capital_aliases": [
+    "The Hague"
+   ],
+   "flag": "🇳🇱",
+   "region": "Europa",
+   "subregion": "Westeuropa",
+   "status": "un",
+   "note": "Amsterdam ist Hauptstadt, Den Haag Regierungssitz."
+  },
+  {
+   "iso": "NO",
+   "name": "Norwegen",
+   "name_aliases": [
+    "Norway"
+   ],
+   "capitals": [
+    "Oslo"
+   ],
+   "capital_aliases": [],
+   "flag": "🇳🇴",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "NP",
+   "name": "Nepal",
+   "name_aliases": [],
+   "capitals": [
+    "Kathmandu"
+   ],
+   "capital_aliases": [],
+   "flag": "🇳🇵",
+   "region": "Asien",
+   "subregion": "Südasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "NR",
+   "name": "Naoero",
+   "name_aliases": [
+    "Nauru"
+   ],
+   "capitals": [
+    "Yaren"
+   ],
+   "capital_aliases": [
+    "Yaren District"
+   ],
+   "flag": "🇳🇷",
+   "region": "Ozeanien",
+   "subregion": "Mikronesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "NZ",
+   "name": "Neuseeland",
+   "name_aliases": [
+    "New Zealand"
+   ],
+   "capitals": [
+    "Wellington"
+   ],
+   "capital_aliases": [],
+   "flag": "🇳🇿",
+   "region": "Ozeanien",
+   "subregion": "Australien und Neuseeland",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "OM",
+   "name": "Oman",
+   "name_aliases": [],
+   "capitals": [
+    "Maskat"
+   ],
+   "capital_aliases": [
+    "Muscat"
+   ],
+   "flag": "🇴🇲",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "PA",
+   "name": "Panama",
+   "name_aliases": [],
+   "capitals": [
+    "Panama-Stadt"
+   ],
+   "capital_aliases": [
+    "Panama City"
+   ],
+   "flag": "🇵🇦",
+   "region": "Amerika",
+   "subregion": "Mittelamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "PE",
+   "name": "Peru",
+   "name_aliases": [],
+   "capitals": [
+    "Lima"
+   ],
+   "capital_aliases": [],
+   "flag": "🇵🇪",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "PG",
+   "name": "Papua-Neuguinea",
+   "name_aliases": [
+    "Papua New Guinea"
+   ],
+   "capitals": [
+    "Port Moresby"
+   ],
+   "capital_aliases": [],
+   "flag": "🇵🇬",
+   "region": "Ozeanien",
+   "subregion": "Melanesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "PH",
+   "name": "Philippinen",
+   "name_aliases": [
+    "Philippines"
+   ],
+   "capitals": [
+    "Manila"
+   ],
+   "capital_aliases": [],
+   "flag": "🇵🇭",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "PK",
+   "name": "Pakistan",
+   "name_aliases": [],
+   "capitals": [
+    "Islamabad",
+    "Rawalpindi"
+   ],
+   "capital_aliases": [],
+   "flag": "🇵🇰",
+   "region": "Asien",
+   "subregion": "Südasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "PL",
+   "name": "Polen",
+   "name_aliases": [
+    "Poland"
+   ],
+   "capitals": [
+    "Warschau"
+   ],
+   "capital_aliases": [
+    "Warsaw"
+   ],
+   "flag": "🇵🇱",
+   "region": "Europa",
+   "subregion": "Mitteleuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "PS",
+   "name": "Palästina",
+   "name_aliases": [
+    "Palestine",
+    "Palaestina",
+    "Palästinensische Gebiete"
+   ],
+   "capitals": [
+    "Ramallah",
+    "Jerusalem",
+    "Ostjerusalem"
+   ],
+   "capital_aliases": [
+    "East Jerusalem"
+   ],
+   "flag": "🇵🇸",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "observer",
+   "note": "Ramallah ist de facto Verwaltungssitz, beansprucht wird Ostjerusalem."
+  },
+  {
+   "iso": "PT",
+   "name": "Portugal",
+   "name_aliases": [],
+   "capitals": [
+    "Lissabon"
+   ],
+   "capital_aliases": [
+    "Lisbon"
+   ],
+   "flag": "🇵🇹",
+   "region": "Europa",
+   "subregion": "Südeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "PW",
+   "name": "Palau",
+   "name_aliases": [],
+   "capitals": [
+    "Ngerulmud"
+   ],
+   "capital_aliases": [],
+   "flag": "🇵🇼",
+   "region": "Ozeanien",
+   "subregion": "Mikronesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "PY",
+   "name": "Paraguay",
+   "name_aliases": [],
+   "capitals": [
+    "Asunción"
+   ],
+   "capital_aliases": [],
+   "flag": "🇵🇾",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "QA",
+   "name": "Katar",
+   "name_aliases": [
+    "Qatar"
+   ],
+   "capitals": [
+    "Doha"
+   ],
+   "capital_aliases": [],
+   "flag": "🇶🇦",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "RO",
+   "name": "Rumänien",
+   "name_aliases": [
+    "Romania"
+   ],
+   "capitals": [
+    "Bukarest"
+   ],
+   "capital_aliases": [
+    "Bucharest"
+   ],
+   "flag": "🇷🇴",
+   "region": "Europa",
+   "subregion": "Südosteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "RS",
+   "name": "Serbien",
+   "name_aliases": [
+    "Serbia"
+   ],
+   "capitals": [
+    "Belgrad"
+   ],
+   "capital_aliases": [
+    "Belgrade"
+   ],
+   "flag": "🇷🇸",
+   "region": "Europa",
+   "subregion": "Südosteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "RU",
+   "name": "Russland",
+   "name_aliases": [
+    "Russia"
+   ],
+   "capitals": [
+    "Moskau"
+   ],
+   "capital_aliases": [
+    "Moscow"
+   ],
+   "flag": "🇷🇺",
+   "region": "Europa",
+   "subregion": "Osteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "RW",
+   "name": "Ruanda",
+   "name_aliases": [
+    "Rwanda"
+   ],
+   "capitals": [
+    "Kigali"
+   ],
+   "capital_aliases": [],
+   "flag": "🇷🇼",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SA",
+   "name": "Saudi-Arabien",
+   "name_aliases": [
+    "Saudi Arabia"
+   ],
+   "capitals": [
+    "Riad"
+   ],
+   "capital_aliases": [
+    "Riyadh"
+   ],
+   "flag": "🇸🇦",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SB",
+   "name": "Salomonen",
+   "name_aliases": [
+    "Solomon Islands"
+   ],
+   "capitals": [
+    "Honiara"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇧",
+   "region": "Ozeanien",
+   "subregion": "Melanesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SC",
+   "name": "Seychellen",
+   "name_aliases": [
+    "Seychelles"
+   ],
+   "capitals": [
+    "Victoria"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇨",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SD",
+   "name": "Sudan",
+   "name_aliases": [],
+   "capitals": [
+    "Chartum"
+   ],
+   "capital_aliases": [
+    "Khartoum"
+   ],
+   "flag": "🇸🇩",
+   "region": "Afrika",
+   "subregion": "Nordafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SE",
+   "name": "Schweden",
+   "name_aliases": [
+    "Sweden"
+   ],
+   "capitals": [
+    "Stockholm"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇪",
+   "region": "Europa",
+   "subregion": "Nordeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SG",
+   "name": "Singapur",
+   "name_aliases": [
+    "Singapore"
+   ],
+   "capitals": [
+    "Singapur"
+   ],
+   "capital_aliases": [
+    "Singapore"
+   ],
+   "flag": "🇸🇬",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SI",
+   "name": "Slowenien",
+   "name_aliases": [
+    "Slovenia"
+   ],
+   "capitals": [
+    "Ljubljana"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇮",
+   "region": "Europa",
+   "subregion": "Mitteleuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SK",
+   "name": "Slowakei",
+   "name_aliases": [
+    "Slovakia"
+   ],
+   "capitals": [
+    "Bratislava"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇰",
+   "region": "Europa",
+   "subregion": "Mitteleuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SL",
+   "name": "Sierra Leone",
+   "name_aliases": [],
+   "capitals": [
+    "Freetown"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇱",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SM",
+   "name": "San Marino",
+   "name_aliases": [],
+   "capitals": [
+    "San Marino"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇲",
+   "region": "Europa",
+   "subregion": "Südeuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SN",
+   "name": "Senegal",
+   "name_aliases": [],
+   "capitals": [
+    "Dakar"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇳",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SO",
+   "name": "Somalia",
+   "name_aliases": [],
+   "capitals": [
+    "Mogadischu"
+   ],
+   "capital_aliases": [
+    "Mogadishu"
+   ],
+   "flag": "🇸🇴",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SR",
+   "name": "Suriname",
+   "name_aliases": [],
+   "capitals": [
+    "Paramaribo"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇷",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SS",
+   "name": "Südsudan",
+   "name_aliases": [
+    "South Sudan"
+   ],
+   "capitals": [
+    "Juba"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇸",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "ST",
+   "name": "São Tomé und Príncipe",
+   "name_aliases": [
+    "São Tomé and Príncipe"
+   ],
+   "capitals": [
+    "São Tomé"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇹",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SV",
+   "name": "El Salvador",
+   "name_aliases": [],
+   "capitals": [
+    "San Salvador"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇻",
+   "region": "Amerika",
+   "subregion": "Mittelamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SY",
+   "name": "Syrien",
+   "name_aliases": [
+    "Syria"
+   ],
+   "capitals": [
+    "Damaskus"
+   ],
+   "capital_aliases": [
+    "Damascus"
+   ],
+   "flag": "🇸🇾",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "SZ",
+   "name": "Eswatini",
+   "name_aliases": [
+    "Swasiland",
+    "Swaziland"
+   ],
+   "capitals": [
+    "Mbabane",
+    "Lobamba"
+   ],
+   "capital_aliases": [],
+   "flag": "🇸🇿",
+   "region": "Afrika",
+   "subregion": "Südliches Afrika",
+   "status": "un",
+   "note": "Mbabane ist Verwaltungssitz, Lobamba Sitz von Koenigshaus und Parlament."
+  },
+  {
+   "iso": "TD",
+   "name": "Tschad",
+   "name_aliases": [
+    "Chad"
+   ],
+   "capitals": [
+    "N’Djamena"
+   ],
+   "capital_aliases": [
+    "N'Djamena"
+   ],
+   "flag": "🇹🇩",
+   "region": "Afrika",
+   "subregion": "Zentralafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TG",
+   "name": "Togo",
+   "name_aliases": [],
+   "capitals": [
+    "Lomé"
+   ],
+   "capital_aliases": [],
+   "flag": "🇹🇬",
+   "region": "Afrika",
+   "subregion": "Westafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TH",
+   "name": "Thailand",
+   "name_aliases": [],
+   "capitals": [
+    "Bangkok"
+   ],
+   "capital_aliases": [],
+   "flag": "🇹🇭",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TJ",
+   "name": "Tadschikistan",
+   "name_aliases": [
+    "Tajikistan"
+   ],
+   "capitals": [
+    "Duschanbe"
+   ],
+   "capital_aliases": [
+    "Dushanbe"
+   ],
+   "flag": "🇹🇯",
+   "region": "Asien",
+   "subregion": "Zentralasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TL",
+   "name": "Osttimor",
+   "name_aliases": [
+    "Timor-Leste"
+   ],
+   "capitals": [
+    "Dili"
+   ],
+   "capital_aliases": [],
+   "flag": "🇹🇱",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TM",
+   "name": "Turkmenistan",
+   "name_aliases": [],
+   "capitals": [
+    "Aşgabat"
+   ],
+   "capital_aliases": [
+    "Ashgabat"
+   ],
+   "flag": "🇹🇲",
+   "region": "Asien",
+   "subregion": "Zentralasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TN",
+   "name": "Tunesien",
+   "name_aliases": [
+    "Tunisia"
+   ],
+   "capitals": [
+    "Tunis"
+   ],
+   "capital_aliases": [],
+   "flag": "🇹🇳",
+   "region": "Afrika",
+   "subregion": "Nordafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TO",
+   "name": "Tonga",
+   "name_aliases": [],
+   "capitals": [
+    "Nukuʻalofa"
+   ],
+   "capital_aliases": [],
+   "flag": "🇹🇴",
+   "region": "Ozeanien",
+   "subregion": "Polynesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TR",
+   "name": "Türkei",
+   "name_aliases": [
+    "Turkey",
+    "Tuerkei",
+    "Türkiye"
+   ],
+   "capitals": [
+    "Ankara"
+   ],
+   "capital_aliases": [],
+   "flag": "🇹🇷",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TT",
+   "name": "Trinidad und Tobago",
+   "name_aliases": [
+    "Trinidad and Tobago"
+   ],
+   "capitals": [
+    "Port of Spain"
+   ],
+   "capital_aliases": [],
+   "flag": "🇹🇹",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TV",
+   "name": "Tuvalu",
+   "name_aliases": [],
+   "capitals": [
+    "Funafuti"
+   ],
+   "capital_aliases": [],
+   "flag": "🇹🇻",
+   "region": "Ozeanien",
+   "subregion": "Polynesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "TZ",
+   "name": "Tansania",
+   "name_aliases": [
+    "Tanzania"
+   ],
+   "capitals": [
+    "Dodoma"
+   ],
+   "capital_aliases": [],
+   "flag": "🇹🇿",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "UA",
+   "name": "Ukraine",
+   "name_aliases": [],
+   "capitals": [
+    "Kiew"
+   ],
+   "capital_aliases": [
+    "Kyiv"
+   ],
+   "flag": "🇺🇦",
+   "region": "Europa",
+   "subregion": "Osteuropa",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "UG",
+   "name": "Uganda",
+   "name_aliases": [],
+   "capitals": [
+    "Kampala"
+   ],
+   "capital_aliases": [],
+   "flag": "🇺🇬",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "US",
+   "name": "Vereinigte Staaten",
+   "name_aliases": [
+    "United States",
+    "USA",
+    "Vereinigte Staaten von Amerika"
+   ],
+   "capitals": [
+    "Washington, D.C."
+   ],
+   "capital_aliases": [
+    "Washington"
+   ],
+   "flag": "🇺🇸",
+   "region": "Amerika",
+   "subregion": "Nordamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "UY",
+   "name": "Uruguay",
+   "name_aliases": [],
+   "capitals": [
+    "Montevideo"
+   ],
+   "capital_aliases": [],
+   "flag": "🇺🇾",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "UZ",
+   "name": "Usbekistan",
+   "name_aliases": [
+    "Uzbekistan"
+   ],
+   "capitals": [
+    "Taschkent"
+   ],
+   "capital_aliases": [
+    "Tashkent"
+   ],
+   "flag": "🇺🇿",
+   "region": "Asien",
+   "subregion": "Zentralasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "VA",
+   "name": "Vatikanstadt",
+   "name_aliases": [
+    "Vatican City",
+    "Vatikan",
+    "Heiliger Stuhl"
+   ],
+   "capitals": [
+    "Vatikanstadt"
+   ],
+   "capital_aliases": [
+    "Vatican City"
+   ],
+   "flag": "🇻🇦",
+   "region": "Europa",
+   "subregion": "Südeuropa",
+   "status": "observer",
+   "note": ""
+  },
+  {
+   "iso": "VC",
+   "name": "St. Vincent und die Grenadinen",
+   "name_aliases": [
+    "Saint Vincent and the Grenadines"
+   ],
+   "capitals": [
+    "Kingstown"
+   ],
+   "capital_aliases": [],
+   "flag": "🇻🇨",
+   "region": "Amerika",
+   "subregion": "Karibik",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "VE",
+   "name": "Venezuela",
+   "name_aliases": [],
+   "capitals": [
+    "Caracas"
+   ],
+   "capital_aliases": [],
+   "flag": "🇻🇪",
+   "region": "Amerika",
+   "subregion": "Südamerika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "VN",
+   "name": "Vietnam",
+   "name_aliases": [],
+   "capitals": [
+    "Hanoi"
+   ],
+   "capital_aliases": [],
+   "flag": "🇻🇳",
+   "region": "Asien",
+   "subregion": "Südostasien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "VU",
+   "name": "Vanuatu",
+   "name_aliases": [],
+   "capitals": [
+    "Port Vila"
+   ],
+   "capital_aliases": [],
+   "flag": "🇻🇺",
+   "region": "Ozeanien",
+   "subregion": "Melanesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "WS",
+   "name": "Samoa",
+   "name_aliases": [],
+   "capitals": [
+    "Apia"
+   ],
+   "capital_aliases": [],
+   "flag": "🇼🇸",
+   "region": "Ozeanien",
+   "subregion": "Polynesien",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "YE",
+   "name": "Jemen",
+   "name_aliases": [
+    "Yemen"
+   ],
+   "capitals": [
+    "Sanaa",
+    "Aden"
+   ],
+   "capital_aliases": [
+    "Sana'a"
+   ],
+   "flag": "🇾🇪",
+   "region": "Asien",
+   "subregion": "Westasien",
+   "status": "un",
+   "note": "Sanaa ist Hauptstadt, Aden seit dem Buergerkrieg provisorischer Regierungssitz."
+  },
+  {
+   "iso": "ZA",
+   "name": "Südafrika",
+   "name_aliases": [
+    "South Africa"
+   ],
+   "capitals": [
+    "Pretoria",
+    "Kapstadt",
+    "Bloemfontein"
+   ],
+   "capital_aliases": [
+    "Cape Town"
+   ],
+   "flag": "🇿🇦",
+   "region": "Afrika",
+   "subregion": "Südliches Afrika",
+   "status": "un",
+   "note": "Drei Hauptstaedte: Pretoria (Regierung), Kapstadt (Parlament), Bloemfontein (Justiz)."
+  },
+  {
+   "iso": "ZM",
+   "name": "Sambia",
+   "name_aliases": [
+    "Zambia"
+   ],
+   "capitals": [
+    "Lusaka"
+   ],
+   "capital_aliases": [],
+   "flag": "🇿🇲",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  },
+  {
+   "iso": "ZW",
+   "name": "Simbabwe",
+   "name_aliases": [
+    "Zimbabwe"
+   ],
+   "capitals": [
+    "Harare"
+   ],
+   "capital_aliases": [],
+   "flag": "🇿🇼",
+   "region": "Afrika",
+   "subregion": "Ostafrika",
+   "status": "un",
+   "note": ""
+  }
+ ]
+}

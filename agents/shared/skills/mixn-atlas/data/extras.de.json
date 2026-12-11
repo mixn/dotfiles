@@ -1,0 +1,26 @@
+[
+ {
+  "iso": "GB-ENG", "name": "England", "name_aliases": [],
+  "capitals": ["London"], "capital_aliases": [],
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "region": "Europa", "subregion": "Nordeuropa", "status": "constituent",
+  "note": "Landesteil des Vereinigten Königreichs, kein souveräner Staat. Eigener Fußballverband seit 1863."
+ },
+ {
+  "iso": "GB-SCT", "name": "Schottland", "name_aliases": ["Scotland"],
+  "capitals": ["Edinburgh"], "capital_aliases": ["Edinburg"],
+  "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "region": "Europa", "subregion": "Nordeuropa", "status": "constituent",
+  "note": "Landesteil des Vereinigten Königreichs mit eigenem Parlament und Rechtssystem."
+ },
+ {
+  "iso": "GB-WLS", "name": "Wales", "name_aliases": ["Cymru"],
+  "capitals": ["Cardiff"], "capital_aliases": ["Caerdydd"],
+  "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿", "region": "Europa", "subregion": "Nordeuropa", "status": "constituent",
+  "note": "Landesteil des Vereinigten Königreichs. Cardiff ist erst seit 1955 offiziell Hauptstadt."
+ },
+ {
+  "iso": "GB-NIR", "name": "Nordirland", "name_aliases": ["Northern Ireland"],
+  "capitals": ["Belfast"], "capital_aliases": [],
+  "flag": "", "region": "Europa", "subregion": "Nordeuropa", "status": "constituent",
+  "note": "Landesteil des Vereinigten Königreichs. Hat seit 1973 keine offizielle eigene Flagge — deshalb keine Flaggenkarten."
+ }
+]

@@ -29,3 +29,6 @@
 **/*.pem
 **/*.p12
 **/*.pfx
+
+# mixn-atlas quiz progress and session log, per machine
+shared/skills/mixn-atlas/state/

@@ -1,0 +1,36 @@
+{
+ "_doc": "Handkorrekturen, werden nach dem Join angewandt. capital = Primaerantwort, capital_extra = zusaetzlich als richtig gewertet, capital_aliases/name_aliases = weitere akzeptierte Schreibweisen, note = kurzer Hinweis beim Auswerten.",
+
+ "AG": { "capital": "St. John's", "capital_aliases": ["Saint John's"] },
+ "NG": { "capital": "Abuja", "capital_aliases": ["Abudscha"] },
+
+ "BO": { "capital": "Sucre", "capital_extra": ["La Paz"], "note": "Sucre ist Verfassungshauptstadt, La Paz Regierungssitz. Beides gilt." },
+ "BJ": { "capital": "Porto-Novo", "capital_extra": ["Cotonou"], "note": "Porto-Novo ist offiziell, Cotonou Regierungssitz." },
+ "CI": { "capital": "Yamoussoukro", "capital_aliases": ["Abidjan"], "note": "Yamoussoukro ist seit 1983 offiziell, Abidjan blieb Regierungssitz.", "name_aliases": ["Cote d'Ivoire", "Côte d'Ivoire", "Ivory Coast"] },
+ "ID": { "capital": "Jakarta", "capital_extra": ["Nusantara"], "note": "Verlegung nach Nusantara laeuft; Jakarta gilt weiterhin." },
+ "IL": { "capital": "Jerusalem", "capital_aliases": ["Tel Aviv", "Tel Aviv-Jaffa"], "note": "Jerusalem ist voelkerrechtlich umstritten; viele Botschaften sitzen in Tel Aviv." },
+ "LK": { "capital": "Sri Jayewardenepura Kotte", "capital_extra": ["Colombo"], "note": "Kotte ist offizielle Hauptstadt, Colombo die grosse Hafen- und Wirtschaftsstadt. Beides gilt." },
+ "MY": { "capital": "Kuala Lumpur", "capital_extra": ["Putrajaya"], "note": "Kuala Lumpur ist Hauptstadt, Putrajaya Regierungssitz." },
+ "NL": { "name": "Niederlande", "capital": "Amsterdam", "capital_aliases": ["Den Haag"], "note": "Amsterdam ist Hauptstadt, Den Haag Regierungssitz.", "name_aliases": ["Holland"] },
+ "PK": { "capital": "Islamabad", "capital_aliases": ["Rawalpindi"] },
+ "PS": { "capital": "Ramallah", "capital_extra": ["Ostjerusalem"], "note": "Ramallah ist de facto Verwaltungssitz, beansprucht wird Ostjerusalem.", "name_aliases": ["Palaestina", "Palästinensische Gebiete"] },
+ "SZ": { "capital": "Mbabane", "capital_extra": ["Lobamba"], "note": "Mbabane ist Verwaltungssitz, Lobamba Sitz von Koenigshaus und Parlament.", "name_aliases": ["Swasiland", "Swaziland"] },
+ "YE": { "capital": "Sanaa", "capital_aliases": ["Sana'a", "Aden"], "note": "Sanaa ist Hauptstadt, Aden seit dem Buergerkrieg provisorischer Regierungssitz." },
+ "ZA": { "capital": "Pretoria", "capital_extra": ["Kapstadt", "Bloemfontein"], "note": "Drei Hauptstaedte: Pretoria (Regierung), Kapstadt (Parlament), Bloemfontein (Justiz)." },
+
+ "BA": { "name_aliases": ["Bosnien", "Bosnien-Herzegowina", "BiH"] },
+ "BY": { "name_aliases": ["Weissrussland", "Weißrussland"] },
+ "CD": { "name_aliases": ["DR Kongo", "Kongo-Kinshasa"] },
+ "CG": { "name_aliases": ["Kongo-Brazzaville"] },
+ "CN": { "name": "China", "name_aliases": ["Volksrepublik China"] },
+ "CV": { "name_aliases": ["Cabo Verde"] },
+ "CZ": { "name_aliases": ["Tschechische Republik"] },
+ "GB": { "name_aliases": ["Grossbritannien", "Großbritannien", "UK"] },
+ "MD": { "name_aliases": ["Moldawien", "Moldau"] },
+ "MK": { "name_aliases": ["Mazedonien"] },
+ "MM": { "name_aliases": ["Birma", "Burma"] },
+ "TL": { "name_aliases": ["Timor-Leste"] },
+ "TR": { "name_aliases": ["Tuerkei", "Türkiye"] },
+ "US": { "name_aliases": ["USA", "Vereinigte Staaten von Amerika"], "capital_aliases": ["Washington"] },
+ "VA": { "name_aliases": ["Vatikan", "Heiliger Stuhl"] }
+}

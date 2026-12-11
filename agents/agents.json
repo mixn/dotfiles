@@ -57,6 +57,22 @@
   ],
   "skills": [
     {
+      "name": "mixn-atlas",
+      "path": "shared/skills/mixn-atlas",
+      "tools": [
+        "claude",
+        "codex"
+      ]
+    },
+    {
+      "name": "mixn-eloquence",
+      "path": "shared/skills/mixn-eloquence",
+      "tools": [
+        "claude",
+        "codex"
+      ]
+    },
+    {
       "name": "mixn-voice",
       "path": "shared/skills/mixn-voice",
       "tools": [
