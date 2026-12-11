@@ -7,8 +7,10 @@
       "source": "github:mvanhorn/last30days-skill",
       "marketplace": "last30days-skill",
       "tools": [
-        "claude"
-      ]
+        "claude",
+        "codex"
+      ],
+      "codex": "npx skills add mvanhorn/last30days-skill -g -a codex"
     },
     {
       "name": "compound-engineering",
@@ -16,8 +18,10 @@
       "source": "github:EveryInc/compound-engineering-plugin",
       "marketplace": "compound-engineering-plugin",
       "tools": [
-        "claude"
-      ]
+        "claude",
+        "codex"
+      ],
+      "codex": "codex plugin marketplace add EveryInc/compound-engineering-plugin && codex plugin add compound-engineering@compound-engineering-plugin"
     },
     {
       "name": "andrej-karpathy-skills",
@@ -34,8 +38,10 @@
       "source": "github:thedotmack/claude-mem",
       "marketplace": "thedotmack",
       "tools": [
-        "claude"
-      ]
+        "claude",
+        "codex"
+      ],
+      "codex": "npx claude-mem install --ide codex-cli"
     },
     {
       "name": "watch",
@@ -43,8 +49,10 @@
       "source": "github:bradautomates/claude-video",
       "marketplace": "claude-video",
       "tools": [
-        "claude"
-      ]
+        "claude",
+        "codex"
+      ],
+      "codex": "git clone https://github.com/bradautomates/claude-video.git ~/.agents/skills/watch"
     }
   ],
   "skills": [
@@ -76,14 +84,16 @@
       "name": "context7",
       "path": "shared/rules/context7.md",
       "tools": [
-        "claude"
+        "claude",
+        "codex"
       ]
     },
     {
       "name": "unslop",
       "path": "shared/rules/unslop.md",
       "tools": [
-        "claude"
+        "claude",
+        "codex"
       ]
     }
   ],

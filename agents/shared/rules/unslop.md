@@ -5,7 +5,7 @@ all prose you produce or edit: chat replies, commit messages, PR descriptions,
 docs, comments, Confluence pages, blog posts, and any text written to a file.
 
 Apply it without being asked and without invoking the Skill tool first. Read
-`~/.claude/skills/unslop/SKILL.md` when you need the full pattern list; the short
+the `unslop` skill's `SKILL.md` when you need the full pattern list; the short
 version is: no puffery, no AI vocabulary, no em dashes, no "not just X but Y", no
 rule-of-three padding, no inline-header lists, no chatbot phrases, no filler, no
 hedging. Prefer active voice, plain words, concrete facts over feelings.
