@@ -3,9 +3,6 @@
 *.local
 *.local.*
 
-# Bootstrap marker
-.bootstrapped
-
 # Anything that smells like runtime state — defense in depth
 **/cache/
 **/sessions/

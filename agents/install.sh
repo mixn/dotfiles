@@ -1,18 +1,13 @@
 #!/usr/bin/env bash
-# agents/install.sh — sync coding-agent configs (Claude Code, Codex, …)
-#                     between ~/.dotfiles and per-tool home dirs.
+# agents/install.sh: link coding-agent configs (Claude Code, Codex, …)
+#                    from ~/.dotfiles into the per-tool home dirs.
 #
 # Usage:
-#   agents/install.sh                  # dry-run — show what would happen
-#   agents/install.sh --apply          # actually do it
-#   agents/install.sh --bootstrap      # first-time migration: move existing
-#                                      # ~/.claude content into the repo
-#   agents/install.sh --bootstrap --apply
+#   agents/install.sh            # dry-run: show what would happen
+#   agents/install.sh --apply    # actually do it
 #
-# Safety:
-#   - allowlist-driven; never touches anything not listed in ALLOW_* arrays
-#   - secret-pattern scan refuses to migrate matching files
-#   - settings.json sanitized to known-safe keys before being moved into repo
+# Skills, rules and commands come from agents.json. A real file already at a
+# link target is moved to ~/.claude/backups/dotfiles-migration/<ts>/ first.
 
 set -euo pipefail
 
@@ -28,13 +23,11 @@ CLAUDE_HOME="$HOME/.claude"
 CODEX_HOME="$HOME/.codex"
 
 APPLY=0
-BOOTSTRAP=0
 for arg in "$@"; do
   case "$arg" in
-    --apply)     APPLY=1 ;;
-    --bootstrap) BOOTSTRAP=1 ;;
+    --apply) APPLY=1 ;;
     -h|--help)
-      sed -n '2,16p' "$0" | sed 's/^# \{0,1\}//'
+      sed -n '2,10p' "$0" | sed 's/^# \{0,1\}//'
       exit 0 ;;
     *) echo "unknown arg: $arg" >&2; exit 2 ;;
   esac
@@ -52,59 +45,6 @@ run()     { if [[ $APPLY -eq 1 ]]; then "$@"; fi; }
 # ─── Preconditions ───────────────────────────────────────────────────────────
 command -v jq >/dev/null || { c_err "jq required (brew install jq)"; exit 1; }
 [[ -f "$MANIFEST" ]] || { c_err "manifest missing: $MANIFEST"; exit 1; }
-
-# ─── Safety: allowlist + denylist ────────────────────────────────────────────
-# Files/dirs we will move from ~/.claude into agents/ during --bootstrap.
-ALLOW_CLAUDE_FILES=(
-  "settings.json"
-  "statusline.sh"
-  "mcp.json"
-)
-ALLOW_CLAUDE_DIRS=(
-  "rules"
-  "commands"
-  "skills"   # only user-authored; plugin skills live under plugins/cache/
-  "agents"
-)
-# Skills owned by an external installer that regenerates them per binary version.
-# Never vendor these into the repo — the copy would silently go stale against the
-# tool that wrote it. `no-mistakes init` (re)writes ~/.claude/skills/no-mistakes.
-DENY_CLAUDE_SKILLS=(
-  "no-mistakes"
-)
-# Note: ~/.claude/hooks/ NOT auto-migrated — plugins write runtime workers there
-# (e.g. ouroboros's gsd-check-update-worker.js). Author hooks manually in
-# agents/claude/hooks/ and they will be symlinked in.
-
-# Codex bootstrap: only migrate AGENTS.md (top-level rules file). config.toml is
-# managed by external installers (e.g. ouroboros) and is intentionally NOT touched.
-ALLOW_CODEX_FILES=(
-  "AGENTS.md"
-  "config.toml"
-)
-
-# Keys preserved when sanitizing settings.json. Anything else is dropped.
-SETTINGS_SAFE_KEYS='["enabledPlugins","extraKnownMarketplaces","theme","voice","voiceEnabled","skipDangerousModePermissionPrompt","skipAutoPermissionPrompt","statusLine"]'
-
-# Regex of secrets we refuse to copy.
-SECRET_RE='(api[_-]?key|secret|password|bearer|authorization|x-api-key|access[_-]?token)[^a-z0-9_-]*[:=][[:space:]]*["'"'"']?[A-Za-z0-9._-]{12,}'
-
-scan_for_secrets() {
-  local target="$1"
-  local hits
-  if [[ -d "$target" ]]; then
-    hits=$(grep -rEIn -i --exclude-dir=node_modules --exclude='*.lock' "$SECRET_RE" "$target" 2>/dev/null || true)
-  elif [[ -f "$target" ]]; then
-    hits=$(grep -EIn -i "$SECRET_RE" "$target" 2>/dev/null || true)
-  else
-    hits=""
-  fi
-  if [[ -n "$hits" ]]; then
-    c_err "secret-shaped content in $target — aborting:"
-    printf '%s\n' "$hits" | head -10 >&2
-    return 1
-  fi
-}
 
 # ─── Helpers ────────────────────────────────────────────────────────────────
 ensure_parent() { mkdir -p "$(dirname "$1")"; }
@@ -134,125 +74,6 @@ link() {
     ensure_parent "$dest"
     ln -sf -- "$src" "$dest"
   fi
-}
-
-# ─── Bootstrap: move existing user content into the repo ────────────────────
-sanitize_settings() {
-  local src="$1" out="$2"
-  jq --argjson keep "$SETTINGS_SAFE_KEYS" \
-     'with_entries(select(.key as $k | $keep | index($k)))' "$src" > "$out"
-  if ! diff -q "$src" "$out" >/dev/null 2>&1; then
-    c_warn "settings.json: dropping non-allowlisted keys"
-    diff <(jq -S 'keys' "$src") <(jq -S 'keys' "$out") || true
-  fi
-}
-
-bootstrap_claude() {
-  c_info "[bootstrap] migrating ~/.claude allowlisted content into repo"
-  local f d src dest
-  for f in "${ALLOW_CLAUDE_FILES[@]}"; do
-    src="$CLAUDE_HOME/$f"
-    [[ -e "$src" && ! -L "$src" ]] || continue
-    case "$f" in
-      settings.json)
-        dest="$AGENTS/claude/settings.json"
-        plan "sanitize+copy $src -> $dest"
-        if [[ $APPLY -eq 1 ]]; then
-          ensure_parent "$dest"
-          sanitize_settings "$src" "$dest"
-        fi
-        ;;
-      *)
-        dest="$AGENTS/claude/$f"
-        scan_for_secrets "$src"
-        plan "move $src -> $dest"
-        if [[ $APPLY -eq 1 ]]; then
-          ensure_parent "$dest"
-          mv -- "$src" "$dest"
-        fi
-        ;;
-    esac
-  done
-
-  for d in "${ALLOW_CLAUDE_DIRS[@]}"; do
-    src="$CLAUDE_HOME/$d"
-    [[ -d "$src" && ! -L "$src" ]] || continue
-    case "$d" in
-      rules|commands)
-        dest="$AGENTS/shared/$d"
-        scan_for_secrets "$src"
-        plan "merge-move $src/* -> $dest/"
-        if [[ $APPLY -eq 1 ]]; then
-          mkdir -p "$dest"
-          # move only files, not subdirs we don't expect
-          shopt -s nullglob dotglob
-          for entry in "$src"/*; do
-            mv -- "$entry" "$dest/"
-          done
-          shopt -u nullglob dotglob
-          rmdir "$src" 2>/dev/null || true
-        fi
-        ;;
-      skills)
-        dest="$AGENTS/shared/skills"
-        plan "merge-move user skills $src/* -> $dest/"
-        if [[ $APPLY -eq 1 ]]; then
-          mkdir -p "$dest"
-          shopt -s nullglob
-          for entry in "$src"/*/; do
-            local name; name=$(basename "$entry")
-            local denied=0 deny
-            for deny in "${DENY_CLAUDE_SKILLS[@]}"; do
-              [[ "$name" == "$deny" ]] && { denied=1; break; }
-            done
-            if [[ $denied -eq 1 ]]; then
-              c_dim "  skip external-owned skill: $name"
-              continue
-            fi
-            scan_for_secrets "$entry"
-            mv -- "$entry" "$dest/$name"
-          done
-          shopt -u nullglob
-          rmdir "$src" 2>/dev/null || true
-        fi
-        ;;
-      hooks|agents)
-        dest="$AGENTS/claude/$d"
-        scan_for_secrets "$src"
-        plan "merge-move $src/* -> $dest/"
-        if [[ $APPLY -eq 1 ]]; then
-          mkdir -p "$dest"
-          shopt -s nullglob dotglob
-          for entry in "$src"/*; do
-            mv -- "$entry" "$dest/"
-          done
-          shopt -u nullglob dotglob
-          rmdir "$src" 2>/dev/null || true
-        fi
-        ;;
-    esac
-  done
-  if [[ $APPLY -eq 1 ]]; then
-    touch "$AGENTS/.bootstrapped"
-  fi
-}
-
-bootstrap_codex() {
-  [[ -d "$CODEX_HOME" ]] || { c_dim "[bootstrap] no ~/.codex; skipping"; return; }
-  c_info "[bootstrap] migrating ~/.codex allowlisted content into repo"
-  local f src dest
-  for f in "${ALLOW_CODEX_FILES[@]}"; do
-    src="$CODEX_HOME/$f"
-    [[ -e "$src" && ! -L "$src" ]] || continue
-    dest="$AGENTS/codex/$f"
-    [[ -e "$dest" ]] && { c_dim "  $dest exists, skipping"; continue; }
-    scan_for_secrets "$src"
-    plan "move $src -> $dest"
-    if [[ $APPLY -eq 1 ]]; then
-      ensure_parent "$dest"
-      mv -- "$src" "$dest"
-    fi
-  done
 }
 
 # ─── Reconcile: create symlinks per manifest ────────────────────────────────
@@ -304,8 +125,8 @@ reconcile_manifest() {
   done < <(jq -r '.skills[]? | "\(.name)\t\(.path)\t\(.tools | join(","))"' "$MANIFEST")
 
   # rules: claude only (per-file). codex consumes rules via merged AGENTS.md
-  # which we deliberately do NOT generate — codex's AGENTS.md is owned by the
-  # user / external installers (e.g. ouroboros).
+  # which we deliberately do NOT generate — codex's AGENTS.md is hand-edited
+  # and also written by installers (e.g. compound-engineering's tool map).
   while IFS=$'\t' read -r name path tools; do
     for tool in ${tools//,/ }; do
       case "$tool" in
@@ -360,15 +181,6 @@ reconcile_plugins() {
 # ─── Main ────────────────────────────────────────────────────────────────────
 mode_label() { [[ $APPLY -eq 1 ]] && echo "APPLY" || echo "DRY-RUN"; }
 c_info "agents/install.sh — mode: $(mode_label)"
-
-if [[ $BOOTSTRAP -eq 1 ]]; then
-  if [[ -f "$AGENTS/.bootstrapped" ]]; then
-    c_warn "already bootstrapped (marker file present); running reconcile only"
-  else
-    bootstrap_claude
-  fi
-  bootstrap_codex
-fi
 
 reconcile_top_level_claude_files
 reconcile_top_level_codex_files
