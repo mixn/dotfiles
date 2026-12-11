@@ -246,6 +246,38 @@ reconcile_plugins() {
   # No reason to duplicate them here.
 }
 
+# MCP servers from agents.json. Only the name and URL live in the repo; each
+# tool keeps its OAuth tokens in its own local store after you sign in once.
+# Claude: user scope in ~/.claude.json, added with `claude mcp add`.
+# Codex: an [mcp_servers.<name>] section appended to agents/codex/config.toml.
+reconcile_mcp() {
+  c_info "[reconcile] MCP servers"
+  local name url tools toml="$AGENTS/codex/config.toml"
+  while IFS=$'\t' read -r name url tools; do
+    if [[ ",$tools," == *",claude,"* ]]; then
+      if jq -e --arg n "$name" '.mcpServers[$n]' "$HOME/.claude.json" >/dev/null 2>&1; then
+        c_dim "  ok    claude mcp: $name"
+      elif ! command -v claude >/dev/null 2>&1; then
+        c_warn "  claude not installed; skipping claude mcp: $name"
+      else
+        plan "claude mcp add --scope user --transport http $name $url"
+        run claude mcp add --scope user --transport http "$name" "$url" >/dev/null
+      fi
+    fi
+    if [[ ",$tools," == *",codex,"* ]]; then
+      if grep -qxF "[mcp_servers.$name]" "$toml" 2>/dev/null; then
+        c_dim "  ok    codex mcp: $name"
+      else
+        plan "add [mcp_servers.$name] to $toml"
+        if [[ $APPLY -eq 1 ]]; then
+          printf '\n[mcp_servers.%s]\nurl = "%s"\n' "$name" "$url" >> "$toml"
+        fi
+      fi
+    fi
+  done < <(jq -r '.mcp[]? | "\(.name)\t\(.url)\t\(.tools | join(","))"' "$MANIFEST")
+  return 0
+}
+
 # ─── Main ────────────────────────────────────────────────────────────────────
 mode_label() { [[ $APPLY -eq 1 ]] && echo "APPLY" || echo "DRY-RUN"; }
 c_info "agents/install.sh — mode: $(mode_label)"
@@ -256,6 +288,7 @@ reconcile_top_level_codex_files
 reconcile_manifest
 prune_stale_links
 reconcile_plugins
+reconcile_mcp
 
 c_ok "done."
 if [[ $APPLY -eq 0 ]]; then

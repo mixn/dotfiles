@@ -114,5 +114,14 @@
     }
   ],
   "commands": [],
-  "mcp": []
+  "mcp": [
+    {
+      "name": "notion",
+      "url": "https://mcp.notion.com/mcp",
+      "tools": [
+        "claude",
+        "codex"
+      ]
+    }
+  ]
 }
