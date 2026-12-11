@@ -135,13 +135,13 @@ reconcile_top_level_codex_files() {
   return 0
 }
 
-# Remove links into this repo that no longer belong: dangling ones (a skill or
-# rule was deleted from the repo) and any in the deprecated $CODEX_HOME/skills.
+# Remove links into this repo that no longer belong: dangling ones (a file was
+# deleted from the repo) and any in the deprecated $CODEX_HOME/skills.
 prune_stale_links() {
   c_info "[reconcile] pruning stale links"
   local dir l
-  for dir in "$CLAUDE_HOME/skills" "$CLAUDE_HOME/rules" "$CLAUDE_HOME/commands" \
-             "$AGENTS_SKILLS" "$CODEX_HOME/skills"; do
+  for dir in "$CLAUDE_HOME" "$CLAUDE_HOME/skills" "$CLAUDE_HOME/rules" \
+             "$CLAUDE_HOME/commands" "$CODEX_HOME" "$AGENTS_SKILLS" "$CODEX_HOME/skills"; do
     [[ -d "$dir" ]] || continue
     for l in "$dir"/*; do
       [[ -L "$l" && "$(readlink "$l")" == "$AGENTS"/* ]] || continue
@@ -157,7 +157,6 @@ prune_stale_links() {
 reconcile_top_level_claude_files() {
   [[ -f "$AGENTS/claude/settings.json" ]] && link "$AGENTS/claude/settings.json" "$CLAUDE_HOME/settings.json"
   [[ -f "$AGENTS/claude/statusline.sh" ]] && link "$AGENTS/claude/statusline.sh" "$CLAUDE_HOME/statusline.sh"
-  [[ -f "$AGENTS/claude/mcp.json" ]]      && link "$AGENTS/claude/mcp.json"      "$CLAUDE_HOME/mcp.json"
   if [[ -d "$AGENTS/claude/hooks" ]]; then
     shopt -s nullglob
     for f in "$AGENTS/claude/hooks"/*; do
