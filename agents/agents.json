@@ -20,15 +20,6 @@
       ]
     },
     {
-      "name": "expo",
-      "manager": "claude-marketplace",
-      "source": "github:expo/skills",
-      "marketplace": "expo-plugins",
-      "tools": [
-        "claude"
-      ]
-    },
-    {
       "name": "andrej-karpathy-skills",
       "manager": "claude-marketplace",
       "source": "github:forrestchang/andrej-karpathy-skills",
@@ -58,38 +49,6 @@
   ],
   "skills": [
     {
-      "name": "bullpen-bracket",
-      "path": "shared/skills/bullpen-bracket",
-      "tools": [
-        "claude",
-        "codex"
-      ]
-    },
-    {
-      "name": "bullpen-cli",
-      "path": "shared/skills/bullpen-cli",
-      "tools": [
-        "claude",
-        "codex"
-      ]
-    },
-    {
-      "name": "canvas-design",
-      "path": "shared/skills/canvas-design",
-      "tools": [
-        "claude",
-        "codex"
-      ]
-    },
-    {
-      "name": "find-docs",
-      "path": "shared/skills/find-docs",
-      "tools": [
-        "claude",
-        "codex"
-      ]
-    },
-    {
       "name": "find-skills",
       "path": "shared/skills/find-skills",
       "tools": [
@@ -98,29 +57,8 @@
       ]
     },
     {
-      "name": "humanizer",
-      "path": "shared/skills/humanizer",
-      "tools": [
-        "claude",
-        "codex"
-      ],
-      "vendored": {
-        "source": "https://github.com/blader/humanizer.git",
-        "ref": "8b3a178",
-        "note": "was a submodule; vendored so the opt-in description can live in this repo. Update by hand: fetch upstream SKILL.md, re-apply the OPT-IN ONLY description block."
-      }
-    },
-    {
       "name": "mixn-voice",
       "path": "shared/skills/mixn-voice",
-      "tools": [
-        "claude",
-        "codex"
-      ]
-    },
-    {
-      "name": "prompt-master",
-      "path": "shared/skills/prompt-master",
       "tools": [
         "claude",
         "codex"

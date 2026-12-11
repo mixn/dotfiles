@@ -50,28 +50,15 @@
   "enabledPlugins": {
     "andrej-karpathy-skills@karpathy-skills": true,
     "compound-engineering@compound-engineering-plugin": true,
-    "expo@claude-plugins-official": false,
     "last30days@last30days-skill": true,
     "claude-mem@thedotmack": true,
     "watch@claude-video": true
   },
   "extraKnownMarketplaces": {
-    "addy-agent-skills": {
-      "source": {
-        "source": "github",
-        "repo": "addyosmani/agent-skills"
-      }
-    },
     "compound-engineering-plugin": {
       "source": {
         "source": "github",
         "repo": "EveryInc/compound-engineering-plugin"
-      }
-    },
-    "expo-plugins": {
-      "source": {
-        "source": "github",
-        "repo": "expo/skills"
       }
     },
     "karpathy-skills": {
