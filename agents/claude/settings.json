@@ -99,6 +99,11 @@
       }
     }
   },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    }
+  },
   "voice": {
     "enabled": true,
     "mode": "hold"
