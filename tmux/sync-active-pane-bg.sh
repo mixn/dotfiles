@@ -30,8 +30,9 @@ ng=$(( g * keep / 100 ))
 nb=$(( b * keep / 100 ))
 new=$(printf "#%02x%02x%02x" "$nr" "$ng" "$nb")
 
-# replace any current value (hex, colourN, or default)
-sed -i.bak -E "s|^tmux_conf_theme_focused_pane_bg=.*|tmux_conf_theme_focused_pane_bg=\"$new\"|" "$CONF"
+# replace any current value (hex, colourN, or default). Write the trailing
+# comment too, so an unchanged bg leaves the tracked file byte-identical.
+sed -i.bak -E "s|^tmux_conf_theme_focused_pane_bg=.*|tmux_conf_theme_focused_pane_bg=\"$new\"  # ghostty bg #$bg darkened ${DARKEN_PCT}%|" "$CONF"
 rm -f "$CONF.bak"
 
 if pgrep -x tmux >/dev/null 2>&1; then
