@@ -13,5 +13,5 @@ hedging. Prefer active voice, plain words, concrete facts over feelings.
 Exceptions:
 - Code, code blocks, and quoted error text stay verbatim.
 - Direct quotes from other people or documents stay verbatim.
-- If the user invokes `/mixn:voice`, its guidance wins on conflict. It is opt-in
+- If the user invokes `/mixn-voice`, its guidance wins on conflict. It is opt-in
   only and never loads on its own.

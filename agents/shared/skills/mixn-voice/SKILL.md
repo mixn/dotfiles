@@ -1,8 +1,8 @@
 ---
-name: mixn:voice
+name: mixn-voice
 description: |
   OPT-IN ONLY. Do not load automatically. Use only when the user explicitly
-  invokes /mixn:voice or names this skill. Do not trigger on generic writing
+  invokes /mixn-voice or names this skill. Do not trigger on generic writing
   requests like "rewrite this" or "write a blog post about X". The always-on
   unslop skill covers baseline AI-tell removal for those.
   What it does when invoked: rewrites text in Milos Sutanovac's personal
@@ -11,7 +11,7 @@ description: |
   opinionated, technically precise, collaborative.
 ---
 
-# mixn:voice — Write Like Miloš
+# mixn-voice — Write Like Miloš
 
 This skill rewrites text to match Miloš Sutanovac's personal voice, as established in his technical blog posts. It first strips AI-generated tells, then shapes the result to fit his style.
 
@@ -127,7 +127,7 @@ Read the result aloud. Ask: "Does this sound like a person who enjoys their work
 **AI-generated input:**
 > This post explores best practices for developer productivity in terminal environments. Developers who invest time in customizing their terminal tools will see significant improvements in their daily workflows. The following tools have been carefully curated to enhance your development experience and boost efficiency.
 
-**After mixn:voice:**
+**After mixn-voice:**
 > ***This post is highly opinionated, based on my personal tools, dotfiles, and preferences — extract what you find useful.*** 😊
 >
 > Some of these I use hundreds of times a day. Others maybe once a month — but I'm always glad to have them.
@@ -137,7 +137,7 @@ Read the result aloud. Ask: "Does this sound like a person who enjoys their work
 **AI-generated input:**
 > The team implemented several optimizations to reduce pipeline runtime. These improvements included parallelization, conditional stages, and resource management. The results were significant.
 
-**After mixn:voice:**
+**After mixn-voice:**
 > Over the last few weeks, we -- the Team Alpha team -- implemented numerous gradual changes to our Jenkins pipelines: better parallelization, conditional stages, smarter resource management, and more.
 >
 > And yes, the `92%` in the title is technically comparing the slowest and fastest pipelines ever, but it makes for a better title. 🤫 The average improvement is expected to range between 65% and 85%, depending on load and conditions.
