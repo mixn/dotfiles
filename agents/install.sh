@@ -246,35 +246,80 @@ reconcile_plugins() {
   # No reason to duplicate them here.
 }
 
-# MCP servers from agents.json. Only the name and URL live in the repo; each
-# tool keeps its OAuth tokens in its own local store after you sign in once.
-# Claude: user scope in ~/.claude.json, added with `claude mcp add`.
-# Codex: an [mcp_servers.<name>] section appended to agents/codex/config.toml.
+# MCP servers from agents.json. The repo holds only how to reach each server:
+# a URL, or a command and its args. Tokens stay in each tool's local store.
+#   Claude: user scope in ~/.claude.json, added with `claude mcp add-json`.
+#   Codex:  an [mcp_servers.<name>] section. Servers for every OS go in the
+#           shared agents/codex/config.toml. Servers with an "os" list are
+#           machine-specific, so they go in Codex's system config instead,
+#           and only once Codex is installed. Codex reads both files.
+# Entries with an "os" list are skipped entirely on other systems.
+# An entry that already exists is left alone; to change one, remove it first.
+CODEX_SYSTEM_CONFIG="${CODEX_SYSTEM_CONFIG:-/etc/codex/config.toml}"
+OS_NAME=$(uname -s | tr '[:upper:]' '[:lower:]')
+
+mcp_codex_toml() {
+  # TOML section for one manifest entry, read as JSON from stdin
+  jq -r '"[mcp_servers.\(.name)]",
+    (if .url then "url = \(.url | @json)"
+     else "command = \(.command | @json)",
+          "args = [\((.args // []) | map(@json) | join(", "))]" end)'
+}
+
+append_to() {
+  # append_to <file>: append stdin, with sudo only when the file isn't writable
+  local file="$1" dir; dir=$(dirname "$1")
+  if [[ -w "$file" || ( ! -e "$file" && -w "$dir" ) ]]; then
+    cat >> "$file"
+  else
+    sudo mkdir -p "$dir" && sudo tee -a "$file" >/dev/null
+  fi
+}
+
 reconcile_mcp() {
   c_info "[reconcile] MCP servers"
-  local name url tools toml="$AGENTS/codex/config.toml"
-  while IFS=$'\t' read -r name url tools; do
+  local entry name tools os json toml
+  while IFS= read -r entry; do
+    name=$(jq -r '.name' <<<"$entry")
+    tools=$(jq -r '.tools | join(",")' <<<"$entry")
+    os=$(jq -r '(.os // []) | join(",")' <<<"$entry")
+    if [[ -n "$os" && ",$os," != *",$OS_NAME,"* ]]; then
+      c_dim "  skip  mcp: $name (only for $os)"
+      continue
+    fi
+
     if [[ ",$tools," == *",claude,"* ]]; then
       if jq -e --arg n "$name" '.mcpServers[$n]' "$HOME/.claude.json" >/dev/null 2>&1; then
         c_dim "  ok    claude mcp: $name"
       elif ! command -v claude >/dev/null 2>&1; then
         c_warn "  claude not installed; skipping claude mcp: $name"
       else
-        plan "claude mcp add --scope user --transport http $name $url"
-        run claude mcp add --scope user --transport http "$name" "$url" >/dev/null
+        json=$(jq -c 'if .url then {type: "http", url}
+                      else {type: "stdio", command, args: (.args // [])} end' <<<"$entry")
+        plan "claude mcp add-json --scope user $name '$json'"
+        run claude mcp add-json --scope user "$name" "$json" >/dev/null
       fi
     fi
+
     if [[ ",$tools," == *",codex,"* ]]; then
+      toml="$AGENTS/codex/config.toml"
+      if [[ -n "$os" ]]; then
+        toml="$CODEX_SYSTEM_CONFIG"
+        if ! command -v codex >/dev/null 2>&1; then
+          c_dim "  skip  codex mcp: $name (codex not installed)"
+          continue
+        fi
+      fi
       if grep -qxF "[mcp_servers.$name]" "$toml" 2>/dev/null; then
-        c_dim "  ok    codex mcp: $name"
+        c_dim "  ok    codex mcp: $name ($toml)"
       else
         plan "add [mcp_servers.$name] to $toml"
         if [[ $APPLY -eq 1 ]]; then
-          printf '\n[mcp_servers.%s]\nurl = "%s"\n' "$name" "$url" >> "$toml"
+          { printf '\n'; mcp_codex_toml <<<"$entry"; } | append_to "$toml"
         fi
       fi
     fi
-  done < <(jq -r '.mcp[]? | "\(.name)\t\(.url)\t\(.tools | join(","))"' "$MANIFEST")
+  done < <(jq -c '.mcp[]?' "$MANIFEST")
   return 0
 }
 

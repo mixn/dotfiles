@@ -122,6 +122,22 @@
         "claude",
         "codex"
       ]
+    },
+    {
+      "name": "things",
+      "command": "uvx",
+      "args": [
+        "--exclude-newer",
+        "7 days",
+        "things-mcp"
+      ],
+      "os": [
+        "darwin"
+      ],
+      "tools": [
+        "claude",
+        "codex"
+      ]
     }
   ]
 }
