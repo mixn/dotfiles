@@ -13,7 +13,7 @@ It is a personal vocabulary collection with two Notion tabs, 🇬🇧 ENGLISH an
 
 Fetch the page and read the `📐 Format & Rules` toggle at the top. That toggle is the authoritative spec and it wins over anything written here, because the user edits it directly. This file exists so you know where to look and what the job is; the page tells you the current rules.
 
-At ~250 entries the fetch may come back truncated. The rules toggle sits at the very top, so it always survives. What may not survive is the neighbouring entry you need as an anchor — see *Inserting* below.
+At ~375 entries the fetch is too large to come back inline and lands in a file instead. Extract the page text with `jq -r '.text' <file>` and grep it for the rules toggle, the neighbouring headwords and the ⚠️ block. Do not try to read it whole.
 
 ## Deciding the tab
 
@@ -24,16 +24,26 @@ Fremdwörter follow the same rule. `iatrogen` handed over in a German sentence i
 ## Entry shape
 
 ```
-**headword**  ·  Domain · Register
+<b>headword</b>  ·  Domain · Register
+
 One-line meaning, plain and concrete.
-*Synonyms:* three · to · five · curated
+
+<i>Synonyms:</i> three · to · five · curated
+
 1. Short sentence.
 2. Short sentence, different grammatical form.
 3. Short sentence.
-*Note:* only when the word is genuinely opaque.
+
+<i>Note:</i> only when the word is genuinely opaque.
 ```
 
-German entries use `*Synonyme:*` and `*Merke:*`, and their sentences and chips are German (`Medizin · formal`, `Rhetorik · abwertend`).
+German entries use `<i>Synonyme:</i>` and `<i>Merke:</i>`, and their sentences and chips are German (`Medizin · formal`, `Rhetorik · abwertend`).
+
+### The look is fixed, the markup is not
+
+What he sees never changes: bold headword, chips, italic labels, numbered sentences, `---` between entries. The markup Notion's API uses for that look does change. Until late 2026 it was `**`/`*` with two leading tabs on every line; the fetch now returns `<b>`/`<i>` tags with no indentation, as above. Both render the same, but a page that mixes them drifts.
+
+So before writing, look at the entries next to your anchor in the fresh fetch and write yours in exactly that form. If the fetch disagrees with this file or with the rules toggle, the fetch wins, because it is what the page holds today. Never write an entry from memory of an older format.
 
 Some judgement calls that keep the page useful:
 
@@ -46,7 +56,7 @@ Some judgement calls that keep the page useful:
 
 A–Z by headword within the tab, under `##` letter headings. German Ä/Ö/Ü sort as A/O/U and ß as ss, per dictionary convention.
 
-Idioms and phrases sort by their **key noun**, not their first word: *die Leviten lesen* → L, *Kampf gegen Windmühlen* → W, *in companionable silence* → S. Write the headword so the sorting is visible: `**Leviten, die ~ lesen**`, `**Windmühlen, Kampf gegen ~**`.
+Idioms and phrases sort by their **key noun**, not their first word: *die Leviten lesen* → L, *Kampf gegen Windmühlen* → W, *in companionable silence* → S. Write the headword so the sorting is visible: `<b>Leviten, die ~ lesen</b>`, `<b>Windmühlen, Kampf gegen ~</b>`.
 
 ## Inserting
 
@@ -54,31 +64,39 @@ Use `update-page` with the `update_content` command. Do not use `insert_content`
 
 Anchor on the **headword line of the alphabetical neighbour** and rewrite it as: your new entry, a `---` divider, then that same line. Headwords are unique across the page. Letter headings are not — `## M` exists in both tabs and fails as an ambiguous match.
 
-Every line needs its two leading tab characters. Lose them and the block falls out of the tab.
+Add no indentation. The tab an entry lands in comes from its anchor.
 
-**Example** — adding `Weltschmerz` to the German tab, between `wankelmütig` and `Windmühlen`:
+**Example**: adding `Weltschmerz` to the German tab, between `wankelmütig` and `Windmühlen`:
 
 ```
 old_str:
-\t\t**Windmühlen, Kampf gegen ~**  ·  Allgemein · Redewendung
+<b>Windmühlen, Kampf gegen ~</b>  ·  Allgemein · Redewendung
 
 new_str:
-\t\t**Weltschmerz**  ·  Philosophie · formal
-\t\tTiefe Traurigkeit über die Unzulänglichkeit der Welt.
-\t\t*Synonyme:* Lebensschmerz · Melancholie · Trübsinn · Weltverdrossenheit
-\t\t1. Ihn packte der Weltschmerz.
-\t\t2. Ein Roman voller Weltschmerz.
-\t\t3. Weltschmerz ist keine Diagnose.
-\t\t*Merke:* von Jean Paul geprägt; im Englischen als Lehnwort übernommen.
-\t\t---
-\t\t**Windmühlen, Kampf gegen ~**  ·  Allgemein · Redewendung
+<b>Weltschmerz</b>  ·  Philosophie · formal
+
+Tiefe Traurigkeit über die Unzulänglichkeit der Welt.
+
+<i>Synonyme:</i> Lebensschmerz · Melancholie · Trübsinn · Weltverdrossenheit
+
+1. Ihn packte der Weltschmerz.
+2. Ein Roman voller Weltschmerz.
+3. Weltschmerz ist keine Diagnose.
+
+<i>Merke:</i> von Jean Paul geprägt; im Englischen als Lehnwort übernommen.
+
+---
+
+<b>Windmühlen, Kampf gegen ~</b>  ·  Allgemein · Redewendung
 ```
+
+After the write, fetch again and check that the new entry matches its neighbours and sits inside the right tab.
 
 If truncation hid the neighbourhood you need, fetch again or ask the user for the adjacent headword — guessing an anchor produces a failed or, worse, a misplaced edit.
 
 ## Spelling and doubt
 
-Words often arrive misheard. Correct an obvious misspelling silently and record the original in the note line as `captured as *…*` / `erfasst als *…*` — the user can then spot a wrong call at a glance, and one word from them fixes it.
+Words often arrive misheard. Correct an obvious misspelling silently and record the original in italics in the note line: `captured as <i>…</i>` / `erfasst als <i>…</i>` — the user can then spot a wrong call at a glance, and one word from them fixes it.
 
 When two plausible readings mean genuinely different things (`Volitity` → *volatility* or *volition*?), do not choose. Add it to the `⚠️ Unclear` / `⚠️ Unklar` block at the end of that tab with the candidates listed. A parked word is honest; a confidently wrong entry teaches the wrong thing.
 

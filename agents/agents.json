@@ -73,6 +73,14 @@
       ]
     },
     {
+      "name": "mixn-triage",
+      "path": "shared/skills/mixn-triage",
+      "tools": [
+        "claude",
+        "codex"
+      ]
+    },
+    {
       "name": "mixn-voice",
       "path": "shared/skills/mixn-voice",
       "tools": [
