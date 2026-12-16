@@ -57,6 +57,20 @@
   ],
   "skills": [
     {
+      "name": "eli5",
+      "path": "shared/skills/eli5",
+      "tools": [
+        "claude",
+        "codex"
+      ],
+      "vendored": {
+        "source": "https://github.com/dreambigou/eli5",
+        "path": "skills/eli5/SKILL.md",
+        "ref": "a766623",
+        "note": "kept byte-identical to upstream; LICENSE copied alongside (MIT)."
+      }
+    },
+    {
       "name": "mixn-atlas",
       "path": "shared/skills/mixn-atlas",
       "tools": [
