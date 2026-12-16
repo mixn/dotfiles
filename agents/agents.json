@@ -53,6 +53,17 @@
         "codex"
       ],
       "codex": "git clone https://github.com/bradautomates/claude-video.git ~/.agents/skills/watch"
+    },
+    {
+      "name": "mattpocock-skills",
+      "manager": "claude-marketplace",
+      "source": "github:mattpocock/skills",
+      "marketplace": "mattpocock",
+      "tools": [
+        "claude",
+        "codex"
+      ],
+      "codex": "codex plugin marketplace add mattpocock/skills && codex plugin add mattpocock-skills@mattpocock"
     }
   ],
   "skills": [

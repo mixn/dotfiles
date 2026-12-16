@@ -52,7 +52,8 @@
     "compound-engineering@compound-engineering-plugin": true,
     "last30days@last30days-skill": true,
     "claude-mem@thedotmack": true,
-    "watch@claude-video": true
+    "watch@claude-video": true,
+    "mattpocock-skills@mattpocock": true
   },
   "extraKnownMarketplaces": {
     "compound-engineering-plugin": {
@@ -91,6 +92,13 @@
         "source": "github",
         "repo": "bradautomates/claude-video"
       }
+    },
+    "mattpocock": {
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      },
+      "autoUpdate": true
     }
   },
   "modelSettings": {
